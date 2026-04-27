@@ -11,6 +11,7 @@ export default defineConfig({
 
       exposes: {
         './Header': './src/components/Header/Header.tsx',
+        "./Form": './src/components/Form/Form.tsx'
       },
 
       shared: {
